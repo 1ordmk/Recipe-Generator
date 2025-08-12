@@ -1,0 +1,68 @@
+{
+  "short_name": "Recipe AI",
+  "name": "AI Recipe Generator",
+  "description": "AI-powered recipe generator that creates recipes from fridge photos",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f97316",
+  "background_color": "#fef7f0",
+  "orientation": "portrait-primary",
+  "categories": ["food", "lifestyle", "utilities"],
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "type": "image/png",
+      "sizes": "1280x720",
+      "form_factor": "wide"
+    },
+    {
+      "src": "screenshot2.png", 
+      "type": "image/png",
+      "sizes": "750x1334",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Upload Photo",
+      "short_name": "Upload",
+      "description": "Quickly upload a fridge photo",
+      "url": "/?action=upload",
+      "icons": [
+        {
+          "src": "camera-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Mock Recipes",
+      "short_name": "Demo",
+      "description": "Try with sample ingredients",
+      "url": "/?action=demo",
+      "icons": [
+        {
+          "src": "recipe-icon-192.png", 
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
